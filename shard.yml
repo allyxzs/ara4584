@@ -1,0 +1,10 @@
+name: ara4584
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Treasure Hunt Curator — treasure hunt curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4584, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4584:
+    main: src/main.cr
